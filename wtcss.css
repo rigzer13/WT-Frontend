@@ -1,0 +1,146 @@
+.whole{
+    background-color:#EFFAFD;}
+.travel{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    background-color:#84f1d4;
+    border-radius: 30px;
+   
+      align-items: center;
+
+}
+
+
+audio,video{
+    padding:10px;
+    margin-bottom: 10px;
+  
+    
+}
+.location{
+     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    background-color: #84f1d4;
+    border-radius: 30px;
+     align-items: center; 
+   
+}
+
+#b1{
+    margin-top: 30px;
+    margin-bottom:20px;
+}
+
+button{
+    width:350px;
+    border-radius: 8px;
+    height: 40px;
+    color:black;
+    background-color: #EFFAFD;
+    cursor:pointer;
+    outline:none;
+     border: 1px solid;
+      border-color:  rgb(241, 241, 241);
+      
+}
+button:hover{
+    opacity: 10px;
+    background-color: rgb(229, 228, 228);
+}
+
+
+.three {
+  display: flex;
+  gap: 50px;
+  margin-top: 50px;
+  margin-left: 50px;
+  margin-right: 50px;
+  margin-bottom: 50px;
+}
+
+.three > div {
+  flex: 2;
+  display: flex;
+  flex-direction: column;}
+
+  .weather{
+     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    background-color: #84f1d4;
+    border-radius: 30px;
+  text-align: center;
+}
+p{
+    font-size: medium;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.update{
+     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    background-color:#84f1d4;
+    border-radius: 30px;
+    align-items: center;
+    margin-bottom: 40px;
+}
+.tr{
+     background-color:#a1f6de;
+    width:500px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    border-radius: 20px;
+    align-items: center;
+    text-align: center;
+}
+
+input{
+    border-radius: 5px;
+    text-align: center;
+     color:black;
+    background-color: #EFFAFD;
+    cursor:pointer;
+    outline:none;
+     border: 1px solid;
+      border-color:  rgb(241, 241, 241);
+      padding: 5px;
+      margin-top: 5px;
+      width:180px
+}
+
+.data{
+    display: flex;
+    flex-direction: row;
+    gap: 80px;
+}
+label{
+    padding:10px;
+    margin-bottom: 10px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.b1{
+    margin-top: 20px;
+    margin-bottom :20px;
+}
+
+
+.xtoj{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    background-color:#84f1d4;
+    border-radius: 30px;
+    align-items: center;
+    text-align: center;
+    
+  
+}
+.b2{
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.space2{
+     height: 15px;
+  background-color:#84f1d4;
+}
+.bottm{
+    margin-bottom: 30px;
+}
